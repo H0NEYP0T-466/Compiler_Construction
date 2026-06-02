@@ -1,0 +1,7 @@
+int a;
+int b;
+a = b + c * d;
+if(a > b)
+x = y;
+else
+x = z;

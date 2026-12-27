@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Compiler Construction Lab — Lex, Yacc and language parsing">
+</h1>
+
 <p align="center">
 
   <!-- Core -->
@@ -23,8 +27,6 @@
   ![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge)
 
 </p>
-
-# 🔧 Compiler Construction Lab
 
 A comprehensive collection of compiler construction laboratory exercises and projects, implementing lexical analyzers, parsers, and compiler components using Lex and Yacc tools.
 
@@ -288,4 +290,4 @@ This project adheres to a [Code of Conduct](./CODE_OF_CONDUCT.md). By participat
 
 ---
 
-<p align="center">Made with ❤ by H0NEYP0T-466</p>
+<p align="center">Made with 💚 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>

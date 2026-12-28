@@ -1,19 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">Compiler Construction</title><desc id="d">An expression tree sculpted in brass on an ink-blue ground.</desc>
-<defs>
-<linearGradient id="blue" x2="1" y2="1"><stop stop-color="#143448"/><stop offset="1" stop-color="#101c30"/></linearGradient>
-<linearGradient id="brass" x2=".4" y2="1"><stop stop-color="#ffe5a1"/><stop offset=".35" stop-color="#d9ae5c"/><stop offset="1" stop-color="#654023"/></linearGradient>
-<radialGradient id="light"><stop stop-color="#e8b85f" stop-opacity=".15"/><stop offset="1" stop-color="#e8b85f" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="1200" height="300" rx="23" fill="url(#blue)"/>
-<ellipse cx="265" cy="154" rx="270" ry="146" fill="url(#light)"/>
-<g transform="translate(260 145)">
-<path d="M0-78Q-25-37-90-21M0-78Q35-36 93-21M93-21Q62 28 37 72M93-21Q131 29 158 72" fill="none" stroke="#081b27" stroke-width="25" stroke-linecap="round" transform="translate(4 9)"/>
-<path d="M0-78Q-25-37-90-21M0-78Q35-36 93-21M93-21Q62 28 37 72M93-21Q131 29 158 72" fill="none" stroke="url(#brass)" stroke-width="19" stroke-linecap="round"/>
-<g fill="url(#brass)" stroke="#ffe1a0" stroke-width="1"><circle cy="-78" r="36"/><circle cx="-90" cy="-21" r="29"/><circle cx="93" cy="-21" r="31"/><circle cx="37" cy="72" r="28"/><circle cx="158" cy="72" r="28"/></g>
-<g text-anchor="middle" fill="#3e3127" font-family="Georgia, serif" font-weight="bold"><text y="-67" font-size="43">+</text><text x="-90" y="-10" font-size="37">a</text><text x="93" y="-9" font-size="43">×</text><text x="37" y="82" font-size="34">b</text><text x="158" y="82" font-size="34">c</text></g>
-<path d="M-160 116Q0 131 219 114" fill="none" stroke="#7593a0" stroke-opacity=".26" stroke-width="2"/>
-</g>
-<g font-family="Georgia,serif" fill="#f8e9c5"><text x="510" y="124" font-size="76" letter-spacing="-3">Compiler</text><text x="508" y="198" font-size="76" letter-spacing="-3">Construction</text></g>
-<text x="513" y="245" font-size="25" font-family="Arial,sans-serif" fill="#bacdd5">Explore the language beneath the code.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Compiler Construction</title><desc>In the syntax tree for a plus b times c, multiplication is nested under addition.</desc>
+<path fill="#e9edfb" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#25285e" font-weight="bold" font-size="68">
+<text x="46" y="108">Compiler</text><text x="46" y="184">Construction</text></g>
+<g font-family="monospace" font-size="34" fill="#454882">
+<text x="49" y="242">Lex + Yacc</text>
+<text x="580" y="165">a+b*c</text>
+<path d="M800 156L915 53L1030 156M948 249L1030 156L1112 249" fill="none" stroke="#676a9f" stroke-width="5"/>
+<circle cx="915" cy="53" r="35"/><circle cx="1030" cy="156" r="35"/>
+<g fill="#fcc46e"><circle cx="800" cy="156" r="35"/><circle cx="948" cy="249" r="35"/><circle cx="1112" cy="249" r="35"/></g>
+<g text-anchor="middle" font-size="43">
+<text x="915" y="67" fill="white">+</text><text x="1030" y="170" fill="white">×</text>
+<text x="800" y="169">a</text><text x="948" y="262">b</text><text x="1112" y="262">c</text>
+</g></g></svg>
